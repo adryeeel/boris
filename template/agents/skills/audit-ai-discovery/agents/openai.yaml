@@ -1,0 +1,4 @@
+interface:
+    display_name: 'Audit AI Discovery'
+    short_description: 'Measure AI search visibility and agent usability'
+    default_prompt: 'Use $audit-ai-discovery to audit our product across AI search surfaces and prioritize evidence-backed fixes.'
