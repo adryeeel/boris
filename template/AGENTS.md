@@ -13,6 +13,7 @@ Read [site constants](apps/web/src/const/site.ts) for site preferences. `apps/we
 | Code, docs or review                      | [Code](docs/quality/code.md), [Documentation](docs/quality/documentation.md), [Review](docs/quality/review.md) |
 | Tests                                     | [Testing](docs/testing/README.md)                                                                              |
 | Performance                               | [Performance](docs/performance/README.md)                                                                      |
+| AI search visibility or agent onboarding  | [AI discovery audit](agents/skills/audit-ai-discovery/SKILL.md)                                                |
 | Issues, branches, commits or PRs          | [Contributing](docs/contributing/README.md)                                                                    |
 | CI or Docker                              | [Delivery](docs/delivery/README.md)                                                                            |
 | Durable choices                           | [Decisions](docs/decisions/README.md)                                                                          |
